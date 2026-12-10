@@ -166,8 +166,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 49f89c168d1e31847b8781cb5dd82edd
-      internalID: -1667914486
+      spriteID: 4a0ab778302df2142a6a3c6da6ee90fd
+      internalID: -172749985
       vertices: []
       indices: 
       edges: []
@@ -187,8 +187,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 57a60dfa51f021240942d1a35776545a
-      internalID: -1377980223
+      spriteID: cbe97d87ba94c4840812ff56d0847d4f
+      internalID: -338012622
       vertices: []
       indices: 
       edges: []
@@ -208,8 +208,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d6f0773d25b120d4ab2c837c0f6e5284
-      internalID: 799176465
+      spriteID: 2778fc04244d4704da3a5b47f629e259
+      internalID: -1254282386
       vertices: []
       indices: 
       edges: []
@@ -229,8 +229,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4c272c4c7dc6e3343b8392e1b866141f
-      internalID: -855503889
+      spriteID: b8f17795a12acc145a35ad7876da0283
+      internalID: -475795901
       vertices: []
       indices: 
       edges: []
@@ -248,10 +248,10 @@ TextureImporter:
     nameFileIdTable:
       HostilEnvironment_0: 300430147
       HostilEnvironment_1: 236071454
-      HostilEnvironment_2: -1667914486
-      HostilEnvironment_3: -1377980223
-      HostilEnvironment_4: 799176465
-      HostilEnvironment_5: -855503889
+      HostilEnvironment_2: -172749985
+      HostilEnvironment_3: -338012622
+      HostilEnvironment_4: -1254282386
+      HostilEnvironment_5: -475795901
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
