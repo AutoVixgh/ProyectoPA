@@ -35,6 +35,8 @@ public class movimientoDelJugador : MonoBehaviour
     // Estado de Habilidades (Gimmicks)
     [HideInInspector] public int activePowerIndex = 0; // 0 = Base, 1 al 5 = Gimmicks
 
+    private float tiempoEmpujeRestante = 0f;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -74,12 +76,19 @@ public class movimientoDelJugador : MonoBehaviour
         {
             return;
         }
+
         HookshotAbility hookScript = GetComponent<HookshotAbility>();
         if (hookScript != null && hookScript.estaEnganchado)
         {
             return; // Pausa el movimiento normal mientras el gancho te impulsa
         }
 
+        if (tiempoEmpujeRestante > 0f)
+        {
+            tiempoEmpujeRestante -= Time.fixedDeltaTime;
+            actualizarAnimator();
+            return;
+        }
         aplicarMovimiento();
         actualizarAnimator();
     }
@@ -106,6 +115,16 @@ public class movimientoDelJugador : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.L) && !estaHaciendoTaunt)
         {
             StartCoroutine(ejecutarTaunt());
+        }
+    }
+    public void AplicarEmpuje(Vector2 fuerza, float duracion)
+    {
+        if (rb == null) rb = GetComponent<Rigidbody2D>();
+        tiempoEmpujeRestante = Mathf.Max(tiempoEmpujeRestante, duracion);
+
+        if (rb != null)
+        {
+            rb.velocity = fuerza;
         }
     }
 

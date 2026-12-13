@@ -7,6 +7,8 @@ public class SlamAbility : MonoBehaviour
     [SerializeField] private float fuerzaSlam = 18f;
     private bool estaHaciendoSlam = false;
 
+    public bool EstaHaciendoSlam => estaHaciendoSlam;
+
     void Start()
     {
         jugador = GetComponent<movimientoDelJugador>();
@@ -15,7 +17,6 @@ public class SlamAbility : MonoBehaviour
 
     void Update()
     {
-        // Activo si el índice es 1, está en el aire y presiona M
         if (jugador != null && jugador.activePowerIndex == 1 && !jugador.jugadorEstaTocandoSuelo && Input.GetKeyDown(KeyCode.M))
         {
             EjecutarSlam();
@@ -34,13 +35,10 @@ public class SlamAbility : MonoBehaviour
         {
             estaHaciendoSlam = false;
 
-            // Si choca con un objeto frágil, lo destruye
-            
-            //if (collision.gameObject.CompareTag("Fragil"))
-            //{
-                //Destroy(collision.gameObject);
-            //}
-            
+            if (collision.gameObject.CompareTag("Fragil"))
+            {
+                Destroy(collision.gameObject);
+            }
         }
     }
 }

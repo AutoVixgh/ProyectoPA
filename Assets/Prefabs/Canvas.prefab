@@ -34,7 +34,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 510.37012, y: 248.052}
+  m_AnchoredPosition: {x: 860.0342, y: 488}
   m_SizeDelta: {x: 56.4522, y: 53.896}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7452597768324094522
@@ -246,8 +246,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -436.6386, y: 209.92151}
-  m_SizeDelta: {x: -873.2772, y: -419.843}
+  m_AnchoredPosition: {x: -635.29663, y: 424.65588}
+  m_SizeDelta: {x: -1270.5933, y: -849.3118}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6320116357747254097
 CanvasRenderer:
@@ -277,7 +277,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 4725ed01c1c9405498f503bfd589c668, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 9d01dd1229a6eda4f9243b036e09ae4a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -315,14 +315,14 @@ RectTransform:
   m_GameObject: {fileID: 3951637941727987685}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.3624, y: 1.3624, z: 1.3624}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1613303030199122649}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -62.2, y: -0.0000071526}
+  m_AnchoredPosition: {x: -172.9, y: -0.0000071526}
   m_SizeDelta: {x: 49.6684, y: 49.0461}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!212 &5587303894307809585
@@ -449,7 +449,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 445.45007, y: 248.052}
+  m_AnchoredPosition: {x: 795.11414, y: 488}
   m_SizeDelta: {x: 56.4522, y: 53.896}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8402629721753781195
@@ -626,7 +626,7 @@ RectTransform:
   m_GameObject: {fileID: 5207470579602647003}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.8132, y: 1.8132, z: 1.8132}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1613303030199122649}
@@ -760,7 +760,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 386.7398, y: 248.052}
+  m_AnchoredPosition: {x: 736.4039, y: 488}
   m_SizeDelta: {x: 56.4522, y: 53.896}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4178843321187358676
@@ -829,14 +829,14 @@ RectTransform:
   m_GameObject: {fileID: 5282214845974421526}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.3801, y: 1.3801, z: 1.3801}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1613303030199122649}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 65.5, y: -0.0000071526}
+  m_AnchoredPosition: {x: 170.7, y: -0.0000071526}
   m_SizeDelta: {x: 49.6684, y: 49.0461}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!212 &2140901133095508108
@@ -1321,7 +1321,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 570.7739, y: 248.052}
+  m_AnchoredPosition: {x: 920.438, y: 488}
   m_SizeDelta: {x: 56.4522, y: 53.896}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3246022352114098016
@@ -1396,7 +1396,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 326.33594, y: 248.052}
+  m_AnchoredPosition: {x: 676, y: 488}
   m_SizeDelta: {x: 56.4522, y: 53.896}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5765259484084842599

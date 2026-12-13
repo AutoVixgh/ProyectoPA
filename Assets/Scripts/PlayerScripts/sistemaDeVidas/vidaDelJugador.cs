@@ -1,51 +1,106 @@
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class vidaDelJugador : MonoBehaviour
 {
-    public int vida;
+    [Header("Vida")]
     public int vidaMaxima = 4;
+    public int vida { get; private set; }
 
-    // sprite idle de la rata
-    public SpriteRenderer playerSr;
+    [Header("Invulnerabilidad")]
+    [SerializeField] private float tiempoInvulnerable = 0.8f;
+    [SerializeField] private float intervaloParpadeo = 0.1f;
+    private bool esInvulnerable = false;
+    private bool estaMuerto = false;
 
-    // script del movimiento del jugador
-    public movimientoDelJugador playerMovement;
+    [Header("Referencias")]
+    [SerializeField] private SpriteRenderer playerSr;
+    [SerializeField] private movimientoDelJugador playerMovement;
+    [SerializeField] private GameOver gameOver;
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip sonidoDanio;
 
-    // script que maneja la pantalla del game over
-    public GameOver gameOver;
+    private Rigidbody2D rb;
 
-    // sonido que la rata reproduce al recibir danio
-    public AudioSource audioSource;
+    void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        if (playerSr == null) playerSr = GetComponent<SpriteRenderer>();
+        if (playerMovement == null) playerMovement = GetComponent<movimientoDelJugador>();
+        if (audioSource == null) audioSource = GetComponent<AudioSource>();
+    }
 
-    // Start is called before the first frame update
     void Start()
     {
-        // la rata comienza la escena teniendo la vida maxima
-        vida = vidaMaxima;    
+        vida = vidaMaxima;
+        estaMuerto = false;
+        esInvulnerable = false;
     }
 
-    // Update is called once per frame
-    void Update()
+    public void QuitarVida(int danio)
     {
-        
+        if (estaMuerto || esInvulnerable || danio <= 0) return;
+
+        vida = Mathf.Max(0, vida - danio);
+
+        if (audioSource != null)
+        {
+            if (sonidoDanio != null)
+                audioSource.PlayOneShot(sonidoDanio);
+            else if (audioSource.clip != null)
+                audioSource.Play();
+        }
+
+        if (vida <= 0)
+        {
+            Morir();
+            return;
+        }
+
+        StartCoroutine(RutinaInvulnerabilidad());
     }
 
-    // funcion en caso de que la rata reciba dano, amount es la cantidad de dano que le hara un obstaculo a la rata
-    public void QuitarVida(int danio) {
-        vida -= danio; 
+    public void CurarVida(int cantidad)
+    {
+        if (estaMuerto || cantidad <= 0) return;
+        vida = Mathf.Min(vidaMaxima, vida + cantidad);
+    }
 
-        // la rata reproduce sonido al recibir dano
-        if (audioSource != null) {
-            audioSource.Play();
+    private IEnumerator RutinaInvulnerabilidad()
+    {
+        esInvulnerable = true;
+        float transcurrido = 0f;
+
+        while (transcurrido < tiempoInvulnerable)
+        {
+            if (playerSr != null)
+                playerSr.enabled = !playerSr.enabled;
+
+            yield return new WaitForSeconds(intervaloParpadeo);
+            transcurrido += intervaloParpadeo;
         }
 
-        // si la cantidad de vidas es menor o igual a 0, quiere decir que la rata murio
-        if (vida <= 0) {
-            playerSr.enabled = false; // se desactiva el sprite de la rata
-            playerMovement.enabled = false; // el script igual
-            gameOver.ActivarGameOver(); // se procede a mostrar el panel de game over 
-        }
+        if (playerSr != null && !estaMuerto)
+            playerSr.enabled = true;
+
+        esInvulnerable = false;
+    }
+
+    private void Morir()
+    {
+        estaMuerto = true;
+        StopAllCoroutines();
+
+        if (playerSr != null)
+            playerSr.enabled = false;
+
+        if (playerMovement != null)
+            playerMovement.enabled = false;
+
+        if (rb != null)
+            rb.velocity = Vector2.zero;
+
+        if (gameOver != null)
+            gameOver.ActivarGameOver();
     }
 }
