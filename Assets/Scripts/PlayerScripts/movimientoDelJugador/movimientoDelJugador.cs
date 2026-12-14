@@ -231,8 +231,8 @@ public class movimientoDelJugador : MonoBehaviour
 
     private void actualizarAnimator()
     {
-        animator.SetFloat("velocityX", Mathf.Abs(rb.velocity.x));
-        animator.SetFloat("velocityY", rb.velocity.y);
+        animator.SetFloat("velocidadEjeX", Mathf.Abs(rb.velocity.x));
+        animator.SetFloat("velocidadEjeY", rb.velocity.y);
         animator.SetBool("IsGrounded", jugadorEstaTocandoSuelo);
         animator.SetBool("IsCrouching", estaAgachado);
     }
