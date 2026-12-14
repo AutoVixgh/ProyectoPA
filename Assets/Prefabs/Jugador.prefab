@@ -189,6 +189,7 @@ GameObject:
   - component: {fileID: 6721545815339712122}
   - component: {fileID: 6646385965466968159}
   - component: {fileID: 7310278875193064805}
+  - component: {fileID: 1746628539008224661}
   m_Layer: 0
   m_Name: Jugador
   m_TagString: Player
@@ -304,9 +305,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 843580ac70829c344ab4f53ebff19980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  velocidadDeMovimientoEjeX: 3
+  velocidadDeMovimientoEjeX: 7
   velocidadAgachadoEjeX: 2.5
-  fuerzaDelSalto: 5
+  fuerzaDelSalto: 8
   groundCheckDistance: 1.1
   groundLayer:
     serializedVersion: 2
@@ -493,7 +494,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c6104e5b1d008c46bbe4d52cb92230e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  fuerzaSuperSalto: 14
+  fuerzaSuperSalto: 18
 --- !u!114 &7266027034026314934
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -522,7 +523,7 @@ MonoBehaviour:
   distanciaGancho: 50
   capaGancho:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   fuerzaImpulsoGancho: 30
   estaEnganchado: 0
 --- !u!114 &6646385965466968159
@@ -537,7 +538,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fb086327065afa42956caaa92b2b6db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  velocidadDash: 12
+  velocidadDash: 18
   duracionDash: 0.2
   haciendoDash: 0
 --- !u!114 &7310278875193064805
@@ -558,3 +559,38 @@ MonoBehaviour:
   gunSpriteRenderer: {fileID: 2112715709046563883}
   offsetDerecha: {x: 0.5, y: 0, z: 0}
   offsetIzquierda: {x: -0.5, y: 0, z: 0}
+--- !u!70 &1746628539008224661
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9036617984951613698}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_Size: {x: 0.71, y: 1.8}
+  m_Direction: 0
