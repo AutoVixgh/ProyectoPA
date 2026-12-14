@@ -179,7 +179,6 @@ GameObject:
   - component: {fileID: 1347713600731138965}
   - component: {fileID: 2880735331126098449}
   - component: {fileID: 7306480734162349278}
-  - component: {fileID: 6456396741719585585}
   - component: {fileID: 4948698039125952370}
   - component: {fileID: 2782854282638849568}
   - component: {fileID: 8983083290346350488}
@@ -293,41 +292,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!70 &6456396741719585585
-CapsuleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9036617984951613698}
-  m_Enabled: 1
-  m_Density: 1
-  m_Material: {fileID: 6200000, guid: 686187516b71bfe4896dd18816eed792, type: 2}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.75, y: 1.7}
-  m_Direction: 0
 --- !u!114 &4948698039125952370
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -488,12 +452,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d22cbef3ced7c54ca3c9d60b8ec7189, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  vida: 4
   vidaMaxima: 4
+  tiempoInvulnerable: 0.8
+  intervaloParpadeo: 0.1
   playerSr: {fileID: 2880735331126098449}
   playerMovement: {fileID: 4948698039125952370}
   gameOver: {fileID: 0}
   audioSource: {fileID: 8983083290346350488}
+  sonidoDanio: {fileID: 0}
 --- !u!114 &3759054932435960369
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -506,8 +472,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 703b028f5d58a1d4eb26e91fe0e9bf0e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  vida: 4
-  vidaMaxima: 4
   corazonVacio: {fileID: 21300000, guid: 42f6513f293bf3e46b7f59d07ef02acf, type: 3}
   corazonLleno: {fileID: 21300000, guid: 348c3c87cd7457241b14c98263a724cb, type: 3}
   ArrayDeVidas:
